@@ -12,11 +12,11 @@ Click any link below to jump into a short, easy lesson with real code examples:
 
 | # | Topic File | What You Will Learn |
 | :--- | :--- | :--- |
-| **01** | [Basics & Core CLI](docs/01-basics-and-cli.md) | IaC, Terraform vs Ansible, core workflow (`init`, `plan`, `apply`), and essential CLI commands. |
-| **02** | [HCL, Variables & Loops](docs/02-hcl-variables-and-loops.md) | Providers, `resource` vs `data`, variables, outputs, locals, functions, `count` vs `for_each`, and `dynamic` blocks. |
-| **03** | [State & Backends](docs/03-state-and-backends.md) | What state is, remote S3 + DynamoDB locking, workspaces, `terraform_remote_state`, and `terraform state` commands. |
-| **04** | [Lifecycle & Modules](docs/04-lifecycle-and-modules.md) | Dependencies, `lifecycle` rules, `import`, `moved` blocks, reusable modules, and multi-account setups. |
-| **05** | [Security, HCP & Scenarios](docs/05-security-hcp-and-scenarios.md) | HCP Terraform, secrets, tagging, testing, debugging (`TF_LOG`), drift recovery, and GitOps CI/CD. |
+| **01** | [Basics & Core CLI](docs/01_basics_core_cli.md) | IaC, Terraform vs Ansible, core workflow (`init`, `plan`, `apply`), and essential CLI commands. |
+| **02** | [HCL, Variables & Loops](docs/02_hcl_variables_and_loops.md) | Providers, `resource` vs `data`, variables, outputs, locals, functions, `count` vs `for_each`, and `dynamic` blocks. |
+| **03** | [State & Backends](docs/03_state_and_backends.md) | What state is, remote S3 + DynamoDB locking, workspaces, `terraform_remote_state`, and `terraform state` commands. |
+| **04** | [Lifecycle & Modules](docs/04_lifecycle_and_modules.md) | Dependencies, `lifecycle` rules, `import`, `moved` blocks, reusable modules, and multi-account setups. |
+| **05** | [Security, HCP & Scenarios](docs/05_security_hcp_and_scenarios.md) | HCP Terraform, secrets, tagging, testing, debugging (`TF_LOG`), drift recovery, and GitOps CI/CD. |
 
 ---
 
